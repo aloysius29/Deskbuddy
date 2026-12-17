@@ -12,22 +12,22 @@ SURPRISED : at a random time in between (SURPRISE_SHOW), then back to NEUTRAL
 
 Wiring (ESP32-C3 Super Mini)
 
-OLED VCC -3V3
-OLED GND - GND
-OLED SDA	- GPIO 8
-OLED SCL	= GPIO 9
-Touch sensor VCC	- 3V3
-Touch sensor GND	- GND
-Touch sensor OUT (I/O)	- GPIO 4
+OLED VCC -3V3,
+OLED GND - GND,
+OLED SDA	- GPIO 8,
+OLED SCL	= GPIO 9,
+Touch sensor VCC	- 3V3,
+Touch sensor GND	- GND,
+Touch sensor OUT (I/O)	- GPIO 4,
 
 Power
 Without battery = direct power supply from usb c input
 With battery=
 
-LiPo +	- TP4056 B+
-LiPo −	- TP4056 B−
-TP4056 OUT+	- ESP32 5V pin (through a slide switch)
-TP4056 OUT− -	ESP32 GND
+LiPo +	- TP4056 B+,
+LiPo −	- TP4056 B−,
+TP4056 OUT+	- ESP32 5V pin (through a slide switch),
+TP4056 OUT− -	ESP32 GND,
 All grounds must be joined together.
 While testing, power the ESP32 over USB-C. Don't plug USB into the ESP32 and run the battery into its 5V pin at the same time.
 Charge the battery by plugging USB into the TP4056 module.
