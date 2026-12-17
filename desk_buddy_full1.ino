@@ -3,18 +3,6 @@
 #include <Wire.h>
 #include <U8g2lib.h>
 
-// =====================================
-// ESP32-C3 SUPERMINI + SH1106 OLED
-// DESK BUDDY - all expressions combined
-// =====================================
-//
-// Behaviour:
-//   NEUTRAL   : default, most of the time
-//   HAPPY     : while the touch sensor is touched
-//   SAD       : after the hand is taken off (SAD_DURATION), then back to NEUTRAL
-//   SLEEPY    : after SLEEP_AFTER of no interaction, lasts SLEEPY_DURATION, then back to NEUTRAL
-//   SURPRISED : at a random time in between (SURPRISE_SHOW), then back to NEUTRAL
-
 #define SDA_PIN 8
 #define SCL_PIN 9
 #define TOUCH_PIN 4
